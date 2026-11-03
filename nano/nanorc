@@ -259,6 +259,9 @@ set functioncolor green
 
 ## To include all existing syntax definitions, you can do:
 include "/usr/share/nano/*.nanorc"
+## Own syntax definitions (nano/syntax/ in the dotfiles repo).
+## Included last, so they win over the system ones on overlapping patterns.
+include "~/.config/nano/syntax/*.nanorc"
 
 
 ## If <Tab> should always produce four spaces when editing a Python file,

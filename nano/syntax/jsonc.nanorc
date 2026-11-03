@@ -1,0 +1,34 @@
+## Syntax highlighting for JSONC (JSON with comments).
+## Adapted from /usr/share/nano/json.nanorc.
+
+syntax jsonc "\.jsonc$"
+# Also pick up files whose first line is an Emacs-style "-*- mode: jsonc -*-".
+header "-\*-.*mode:[[:blank:]]*jsonc"
+# Lets M-3 (toggle comment) use // comments.
+comment "//"
+
+# Numbers (used as value).
+color green ":[[:blank:]]*\-?(0|[1-9][0-9]*)(\.[0-9]+)?([Ee]?[-+]?[0-9]+)?"
+# Values (well, any string).
+color brightmagenta "".+""
+# Hex numbers (used as value).
+color green ":[[:blank:]]*"#[[:xdigit:]]+""
+# Escapes.
+color green "\\(["\/bfnrt]|u[[:xdigit:]]{4})"
+# Special words.
+color green "\<(true|false|null)\>"
+
+# Names (very unlikely to contain a quote).
+color brightblue ""[^"]+"[[:blank:]]*:"
+
+# Brackets, braces, and separators.
+color brightblue "[][]"
+color brightred "[{},:]"
+
+# Comments. Requiring a blank, comma or line start before the comment marker
+# keeps URLs ("https://...") and globs ("/opt/*") inside strings from matching.
+color cyan "(^|[[:blank:],])//.*"
+color cyan start="(^|[[:blank:],])/\*" end="\*/"
+
+# Trailing whitespace.
+color ,green "[[:space:]]+$"
