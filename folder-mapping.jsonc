@@ -22,6 +22,7 @@
     "sway": "~/.config/sway",
     "mako": "~/.config/mako",
     "kitty": "~/.config/kitty",
+    "fctix5": "~/.config/fcitx5",
     "pinnacle": "~/.config/pinnacle",
     "niri":  "~/.config/niri",
     "doom": "~/.config/doom",
