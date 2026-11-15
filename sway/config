@@ -60,13 +60,10 @@ output "ASUSTek COMPUTER INC VG27A M1LMQS007922" {
 }
 
 ### Idle and locking configuration
-#exec swayidle -w \
-#         timeout 300 'swaylock -f -c 000000 --line-color 191b22 --ring-color 191b22 --key-hl-color 7d98ec --inside-color 000000' \
-#         timeout 600 'swaymsg "output * power off"' \
-#              resume 'swaymsg "output * power on"' \
-#         before-sleep 'swaylock -f -c 000000 --line-color 191b22 --ring-color 191b22 --key-hl-color 7d98ec --inside-color 000000'
+# ~/.config/swayidle and ~/.config/swaylock takes care of the config there
+exec swayidle -w
 
-bindsym $mod+Backspace exec swaylock -f -c 000000 --line-color 191b22 --ring-color 191b22 --key-hl-color 7d98ec --inside-color 000000
+bindsym $mod+Backspace exec swaylock -f
 
 # This will lock your screen after 300 seconds of inactivity, then turn off
 # your displays after another 300 seconds, and turn your screens back on when
@@ -290,6 +287,7 @@ for_window [app_id="floatingFoot"] floating enable, resize set 1270 px 700 px, b
 for_window [app_id="kitty-sway-launcher-desktop"] floating enable, resize set 1270 px 700 px, border pixel
 for_window [app_id="mpv"] floating enable, border pixel
 for_window [class="feh"] floating enable, border pixel
+for_window [class="REAPER"] floating enable, border pixel
 for_window [app_id="org.gnome.Loupe"] floating enable, resize set 1400 px 1000 px, border pixel
 for_window [app_id="nemo"] move scratchpad, resize set 1270 px 700 px, border pixel, scratchpad show
 for_window [app_id="foot"] border pixel

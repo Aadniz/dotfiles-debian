@@ -13,23 +13,25 @@
     "*.swp"
   ],
   "folders": {
+    "doom": "~/.config/doom",
+    "fastfetch": "~/.config/fastfetch",
+    "fctix5": "~/.config/fcitx5",
     "feh": "~/.config/feh",
     "fish": "~/.config/fish",
-    "fastfetch": "~/.config/fastfetch",
-    "wofi": "~/.config/wofi",
-    "hypr": "~/.config/hypr",
-    "waybar": "~/.config/waybar",
-    "sway": "~/.config/sway",
-    "mako": "~/.config/mako",
-    "kitty": "~/.config/kitty",
-    "fctix5": "~/.config/fcitx5",
-    "pinnacle": "~/.config/pinnacle",
-    "niri":  "~/.config/niri",
-    "doom": "~/.config/doom",
     "foot": "~/.config/foot",
+    "hypr": "~/.config/hypr",
     "i3blocks": "~/.config/i3blocks",
-    "workstyle": "~/.config/workstyle",
+    "kitty": "~/.config/kitty",
+    "mako": "~/.config/mako",
     "nano": "~/.config/nano",
-    "vesktop": "~/.config/vesktop/settings"
+    "niri":  "~/.config/niri",
+    "pinnacle": "~/.config/pinnacle",
+    "sway": "~/.config/sway",
+    "swayidle": "~/.config/swayidle",
+    "swaylock": "~/.config/swaylock",
+    "vesktop": "~/.config/vesktop/settings",
+    "waybar": "~/.config/waybar",
+    "wofi": "~/.config/wofi",
+    "workstyle": "~/.config/workstyle"
   }
 }
