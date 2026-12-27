@@ -143,6 +143,13 @@ Installed packages with apt
 
 </details>
 
+### APT repositories
+
+Third-party apt repositories the packages above come from
+
+<!--BEGIN_APT_REPOSITORIES-->
+<!--END_APT_REPOSITORIES-->
+
 ### Source packages
 
 All the packages installed from source (or not found in apt)
